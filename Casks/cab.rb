@@ -1,8 +1,8 @@
 cask "cab" do
   # The release workflow in Vessup/cab rewrites these two lines; keep each on
   # one line in this form.
-  version "1.7.0"
-  sha256 "486c14e8697c732ad87b0258ec0557467b8c29a99dd399715552c94e1b2d9468"
+  version "1.8.0"
+  sha256 "a65ab18ebeedff4ba9a8683e7c44a3a7c15b7e3631b138c7958f2bafdb40f270"
 
   url "https://github.com/Vessup/homebrew-tap/releases/download/cab-v#{version}/Cab.dmg"
   name "Cab"
