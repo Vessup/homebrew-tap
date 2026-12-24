@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Cab</title>
     <link>https://cablauncher.com/</link>
     <item>
-      <title>Cab 1.12.0</title>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+      <title>Cab 1.13.0</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/Vessup/homebrew-tap/releases/tag/cab-v1.12.0</sparkle:fullReleaseNotesLink>
-      <enclosure url="https://github.com/Vessup/homebrew-tap/releases/download/cab-v1.12.0/Cab.dmg" type="application/octet-stream" sparkle:edSignature="1/xKXIzH6WsLVOAEKnXHFJIKhVBomdlZ4/FkzQWOAo/br0o7eD8gdXH1eZ78ZSBVEkweod5+5Ep7EBT2ywTaBw==" length="35451534"></enclosure>
+      <sparkle:fullReleaseNotesLink>https://github.com/Vessup/homebrew-tap/releases/tag/cab-v1.13.0</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Vessup/homebrew-tap/releases/download/cab-v1.13.0/Cab.dmg" type="application/octet-stream" sparkle:edSignature="pmXt32ocAJ5L6+RR6y01KJfNXpm0pTR0samJ2st21wNH0o7evA74zMhMrG41OTQDNssSjIzNGizV/EKfRAD5Ag==" length="42698256"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RM/Us+W7KnOZQPh3jfCq/lP82GHccqHQK2JTLSiAtQarBAdy1FUEoh28vzbv/d6RxQnDuJICmZ5n2mGIxt21Cw==
+edSignature: FvbhGkOSV+XtjSfxfb2xdSJddLVRUNRlzFDbMXQFgKhyHAdoOcqyhuPzLewxnMmxA9fCsNjaaSWjv1zfcDqMDA==
 length: 1121
 -->
